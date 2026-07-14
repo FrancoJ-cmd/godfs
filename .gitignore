@@ -1,0 +1,12 @@
+# compiled binaries
+godfs
+*.exe
+
+# runtime state, created when the cluster runs
+logs.txt
+*.log
+namenode/data/
+datanodes/datanode*/
+datanodes/temp_pending/
+client_data/
+node_id.txt
